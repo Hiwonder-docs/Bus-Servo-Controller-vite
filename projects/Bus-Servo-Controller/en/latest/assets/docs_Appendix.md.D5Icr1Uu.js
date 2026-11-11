@@ -1,0 +1,13 @@
+import { _ as _export_sfc, o as openBlock, c as createElementBlock, ak as createStaticVNode } from "./chunks/framework.fGAwZ-yb.js";
+const __pageData = JSON.parse('{"title":"Appendix","description":"","frontmatter":{},"headers":[],"relativePath":"docs/Appendix.md","filePath":"docs/Appendix.md"}');
+const _sfc_main = { name: "docs/Appendix.md" };
+function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+  return openBlock(), createElementBlock("div", null, [..._cache[0] || (_cache[0] = [
+    createStaticVNode('<h1 id="appendix" tabindex="-1">Appendix <a class="header-anchor" href="#appendix" aria-label="Permalink to &quot;Appendix&quot;">​</a></h1><ul><li>Google Drive : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">Bus Servo Controller Resources</a></li><li>Arduino Installation Package : <a href="https://www.arduino.cc/en/software" target="_blank" rel="noreferrer">Arduino IDE Package.7z</a></li><li>C51 Software : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">C51</a></li><li>STM32 Software : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">STM32</a></li><li>EPS32 Software : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">Hiwonder Python Editor</a></li><li>microbit Software : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">MICROBIT</a></li><li>Scratch Software : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">WonderCode Installation Package</a></li><li>Remote Connection Tool (for Raspberry Pi &amp; Jetson) : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">nomachine &amp; MobaXterm</a></li><li>PC Software : <a href="https://drive.google.com/drive/folders/1AdJ1tJUo6wTj9AeKCvme3zCCPlkXfonw" target="_blank" rel="noreferrer">Bus Servo Control</a></li><li>APP(Android) : <a href="https://drive.google.com/drive/folders/1ocfsyLbK9hZSZ_zu5OQy1_6I-vVmwg9D?usp=sharing" target="_blank" rel="noreferrer">ServoControl</a></li><li>APP(iOS) : <a href="https://apps.apple.com/us/app/servocontrol/id6473884994" target="_blank" rel="noreferrer">ServoControl</a></li></ul>', 2)
+  ])]);
+}
+const Appendix = /* @__PURE__ */ _export_sfc(_sfc_main, [["render", _sfc_render]]);
+export {
+  __pageData,
+  Appendix as default
+};
